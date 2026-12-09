@@ -1,8 +1,8 @@
 {
   "name": "overhearly",
   "displayName": "Overhearly",
-  "description": "Find people on X who publicly posted that they need a product like yours, and get the reply or DM to send them. Overhearly reads public posts only and never contacts anyone: you decide and send every message yourself.",
-  "version": "1.0.2",
+  "description": "Find people on X who publicly posted that they need a product like yours, and get the reply or DM to send them. Overhearly reads public posts only and never contacts or notifies anyone: you decide and send every message yourself, under your own name. A public notice for the people found (overhearly.com/privacy) says what is kept and how to be removed.",
+  "version": "1.0.3",
   "author": {
     "name": "Overhearly",
     "email": "support@overhearly.com",

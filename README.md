@@ -24,7 +24,7 @@ Then ask: "Find customers for my product https://example.com".
 
 ## What Overhearly reads and stores about the people it finds
 
-**Reads:** only public information on X. That's public posts that match your product, with the public profile details X shows next to them (name, handle, bio, location, website, follower and post counts, account age, verification), which the filter uses to judge fit. After you send a public message, it checks the public thread for a reply to the message you sent. For a message you marked as sent by hand, it reads that person's latest public posts at most once an hour to find their reply. It never reads DMs or private or protected accounts. A DM reply reaches Overhearly only if you paste it in.
+**Reads:** only public information on X. That's public posts that match your product, with the public profile details X shows next to them (name, handle, bio, location, website, follower and post counts, account age, verification), which the filter uses to judge fit. After you send a public message, it checks the public thread for a reply to the message you sent. For a message you marked as sent by hand, it reads that person's latest public posts to find their reply: only while you have Overhearly open, at most once an hour, and for 7 days at most after your last message. It stops once they reply or you close the lead. It never reads DMs or private or protected accounts. A DM reply reaches Overhearly only if you paste it in.
 
 **Stores**, only inside your own account:
 
@@ -32,6 +32,11 @@ Then ask: "Find customers for my product https://example.com".
 - your drafts, the messages you sent, the replies found or pasted, and your notes
 
 For people not shown to you, a finished search keeps only their handle, the post's link and the verdict, so the same post isn't judged twice. Nothing is shared between accounts, sold, or used for advertising.
+
+**Are the people found told?** Overhearly doesn't message or notify them; it never contacts anyone. What they're told comes from two places:
+
+- A public notice for them at https://overhearly.com/privacy#people-found says what is read and kept about them, why, for how long, and how to be removed.
+- If you contact someone, your message comes from your own X account under your own name, so they see who wrote to them.
 
 **Removal:** everything is deleted with your account. Anyone who appears in results can email support@overhearly.com to be removed from every account and skipped by future searches. Details: https://overhearly.com/privacy
 
