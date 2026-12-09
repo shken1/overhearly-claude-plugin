@@ -1,0 +1,23 @@
+{
+  "name": "overhearly",
+  "displayName": "Overhearly",
+  "description": "Find people on X who need your product right now, and get the reply or DM to send them. You send it yourself.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Overhearly",
+    "email": "support@overhearly.com",
+    "url": "https://overhearly.com"
+  },
+  "homepage": "https://overhearly.com/assistants",
+  "repository": "https://github.com/shken1/overhearly-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "leads",
+    "customers",
+    "x",
+    "twitter",
+    "sales",
+    "founders"
+  ],
+  "privacyPolicyUrl": "https://overhearly.com/privacy"
+}

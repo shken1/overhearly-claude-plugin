@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "overhearly": { "type": "http", "url": "https://overhearly.com/mcp" }
+  }
+}

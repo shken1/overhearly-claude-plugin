@@ -1,0 +1,17 @@
+{
+  "name": "overhearly",
+  "owner": {
+    "name": "Overhearly",
+    "email": "support@overhearly.com"
+  },
+  "metadata": {
+    "description": "Overhearly for Claude: find people on X who need your product, and get the message to send them."
+  },
+  "plugins": [
+    {
+      "name": "overhearly",
+      "source": "./",
+      "description": "Find people on X who need your product right now, and get the reply or DM to send them. You send it yourself."
+    }
+  ]
+}
