@@ -1,8 +1,8 @@
 {
   "name": "overhearly",
   "displayName": "Overhearly",
-  "description": "Find people on X who need your product right now, and get the reply or DM to send them. You send it yourself.",
-  "version": "1.0.0",
+  "description": "Find people on X who publicly posted that they need a product like yours, and get the reply or DM to send them. Overhearly reads public posts only and never contacts anyone: you decide and send every message yourself.",
+  "version": "1.0.1",
   "author": {
     "name": "Overhearly",
     "email": "support@overhearly.com",

@@ -10,6 +10,7 @@ license: MIT
 2. The search takes 1–3 minutes. Tell the user, then call `list_leads` (view `today`, or `new`) when they ask. If `search.status` is `running`, say how long it has run (`running_for_s`) and check again after `check_again_in_s` seconds; a running search is not stuck.
 3. Show each person briefly: name and handle, a one-line summary of their post, why they fit (strength), the post link.
 4. For the person the user picks, call `get_draft` and show the message exactly as written, with where to send it (`send_where`). If it's a DM handoff, show `thread_text` first (it goes under their reply) and then the DM.
-5. The user sends every message themselves on X. Never say a message was sent unless they confirm it; then call `mark_sent` with the `message_id`.
+5. Nothing is sent to the people found: the user decides whether to contact anyone and sends every message themselves on X, under their own name. Never say a message was sent unless they confirm it; then call `mark_sent` with the `message_id`. Overhearly then checks the public thread for a reply to the message they sent. It can't read DMs, so a DM reply reaches it only if the user pastes it.
 6. When the answer includes a `trial` field, pass on its `url`, `what_you_get` and `terms` as given.
-7. To drop someone, call `close_lead` with the reason the user gives (tried, paid, not_interested, not_fit).
+7. If the user asks what Overhearly knows about a person: only their public posts, the public profile details X shows with them, and replies in the public thread, stored in the user's own account and deleted with it (https://overhearly.com/privacy).
+8. To drop someone, call `close_lead` with the reason the user gives (tried, paid, not_interested, not_fit).
