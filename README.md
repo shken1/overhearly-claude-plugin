@@ -24,22 +24,16 @@ Then ask: "Find customers for my product https://example.com".
 
 ## What Overhearly reads and stores about the people it finds
 
-**What it reads.** Only public information on X:
+**Reads:** only public information on X. That's public posts that match your product, with the public profile details X shows next to them (name, handle, bio, location, website, follower and post counts, account age, verification), which the filter uses to judge fit. After you send a public message, it checks the public thread for a reply to the message you sent. For a message you marked as sent by hand, it reads that person's latest public posts at most once an hour to find their reply. It never reads DMs or private or protected accounts. A DM reply reaches Overhearly only if you paste it in.
 
-- Public posts that match your product, with the public profile details X shows next to each post: name, handle, bio, location, website, follower and post counts, account age and verification. The filter uses them to judge whether a post comes from a likely customer.
-- After you send a public message, Overhearly checks the public thread for a reply to the message you sent. If you marked a message as sent by hand (so its link isn't known), it reads that person's latest public posts, at most once an hour, to find their reply in the same conversation.
+**Stores**, only inside your own account:
 
-**What it never reads.** DMs, private or protected accounts, or anything that isn't public. A reply someone sent you by DM reaches Overhearly only if you paste it in. Beyond what's listed here, it reads nothing about them.
+- for people shown to you: handle, display name, bio, follower count, their matching public posts, and why they fit your product
+- your drafts, the messages you sent, the replies found or pasted, and your notes
 
-**What it stores.** Only inside your own account, visible to no one else:
+For people not shown to you, a finished search keeps only their handle, the post's link and the verdict, so the same post isn't judged twice. Nothing is shared between accounts, sold, or used for advertising.
 
-- for each person shown to you: their handle and display name, follower count, the public post (text, link and date), and a short note on why it fits your product
-- for each search, the public posts it looked at, with each author's bio and why the post was or wasn't a fit
-- your drafts, the messages you sent, the public replies found, the replies you pasted, and your notes
-
-Each person shown to you keeps only their latest matching post. Nothing is shared between Overhearly accounts, sold, or used for advertising.
-
-**How long.** It's deleted with your account. Anyone who appears in results can ask for their posts to be removed by emailing support@overhearly.com. Details: https://overhearly.com/privacy
+**Removal:** everything is deleted with your account. Anyone who appears in results can email support@overhearly.com to be removed from every account and skipped by future searches. Details: https://overhearly.com/privacy
 
 ## Tools
 
